@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Public information for the YoFa S3Cache Google Drive Sync private backup utility.">
+  <title>YoFa S3Cache Google Drive Sync</title>
+  <style>
+    :root { color-scheme: light; --ink: #172033; --muted: #5f6b7c; --line: #dfe5ec; --surface: #ffffff; --wash: #f4f7fa; --accent: #166534; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--wash); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(100% - 32px, 760px); margin: 56px auto; padding: 48px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 16px 48px rgba(23, 32, 51, 0.08); }
+    .eyebrow { display: inline-block; margin-bottom: 16px; padding: 5px 11px; border: 1px solid #bbd8c3; border-radius: 999px; color: var(--accent); background: #f0fdf4; font-size: 13px; font-weight: 700; letter-spacing: 0.02em; }
+    h1 { margin: 0; font-size: clamp(32px, 6vw, 48px); line-height: 1.08; letter-spacing: -0.035em; }
+    h2 { margin: 36px 0 10px; font-size: 20px; line-height: 1.3; }
+    p { margin: 12px 0; }
+    .lede { margin-top: 22px; color: var(--muted); font-size: 19px; }
+    ul { margin: 12px 0 0; padding-left: 22px; }
+    li + li { margin-top: 8px; }
+    footer { display: flex; flex-wrap: wrap; gap: 12px 22px; margin-top: 42px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    a { color: #0b57d0; text-underline-offset: 3px; }
+    @media (max-width: 600px) { main { margin: 20px auto; padding: 28px 22px; border-radius: 16px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="eyebrow">Private operator utility</span>
+    <h1>YoFa S3Cache Google Drive Sync</h1>
+    <p class="lede">A private backup tool that copies configured YoFa project data and current Git repository archives from an operator-managed Raspberry Pi to the operator's Google Drive.</p>
+
+    <h2>What the utility does</h2>
+    <ul>
+      <li>Uploads and updates backup files in operator-configured Google Drive locations.</li>
+      <li>Maintains one current visible archive for each configured Git repository instead of creating a new visible file for every commit.</li>
+      <li>Checks uploaded backup metadata so the operator can verify and restore the latest copy.</li>
+    </ul>
+
+    <h2>Access and availability</h2>
+    <p>This is not a public consumer service. It has no public sign-up, advertising, analytics, or data-sharing feature. Google Drive access occurs only after the operator grants consent through Google's OAuth flow.</p>
+    <p>This informational site does not collect personal information, set cookies, or accept user input.</p>
+
+    <footer>
+      <span>YoFa backup operations</span>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of service</a>
+    </footer>
+  </main>
+</body>
+</html>
